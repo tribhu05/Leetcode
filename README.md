@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0726-number-of-atoms](https://github.com/tribhu05/Leetcode/tree/master/0726-number-of-atoms) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tribhu05/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/tribhu05/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/tribhu05/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tribhu05/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/tribhu05/Leetcode/tree/master/1768-merge-strings-alternately) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/tribhu05/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/tribhu05/Leetcode/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/tribhu05/Leetcode/tree/master/0875-koko-eating-bananas) |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/tribhu05/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tribhu05/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1732-find-the-highest-altitude](https://github.com/tribhu05/Leetcode/tree/master/1732-find-the-highest-altitude) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/tribhu05/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tribhu05/Leetcode/tree/master/0242-valid-anagram) |
 | [0726-number-of-atoms](https://github.com/tribhu05/Leetcode/tree/master/0726-number-of-atoms) |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/tribhu05/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/tribhu05/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/tribhu05/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/tribhu05/Leetcode/tree/master/0242-valid-anagram) |
 | [0726-number-of-atoms](https://github.com/tribhu05/Leetcode/tree/master/0726-number-of-atoms) |
 | [0853-car-fleet](https://github.com/tribhu05/Leetcode/tree/master/0853-car-fleet) |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tribhu05/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tribhu05/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/tribhu05/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -256,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/tribhu05/Leetcode/tree/master/0127-word-ladder) |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -351,4 +356,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tribhu05/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
