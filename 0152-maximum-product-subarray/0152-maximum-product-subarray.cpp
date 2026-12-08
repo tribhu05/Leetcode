@@ -1,15 +1,19 @@
+
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        int ans = nums[0];
+        int maxi = nums[0], mini = nums[0], ans = nums[0];
 
-        for (int i = 0; i < nums.size(); i++) {
-            int product = 1;
+        for (int i = 1; i < nums.size(); i++) {
+            int x = nums[i];
 
-            for (int j = i; j < nums.size(); j++) {
-                product *= nums[j];
-                ans = max(ans, product);
-            }
+            if (x < 0)
+                swap(maxi, mini);
+
+            maxi = max(x, maxi * x);
+            mini = min(x, mini * x);
+
+            ans = max(ans, maxi);
         }
 
         return ans;
