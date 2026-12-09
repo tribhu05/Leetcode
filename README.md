@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/tribhu05/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/tribhu05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/tribhu05/Leetcode/tree/master/0202-happy-number) |
+| [0279-perfect-squares](https://github.com/tribhu05/Leetcode/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/tribhu05/Leetcode/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tribhu05/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2409-count-days-spent-together](https://github.com/tribhu05/Leetcode/tree/master/2409-count-days-spent-together) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/tribhu05/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/tribhu05/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/tribhu05/Leetcode/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/tribhu05/Leetcode/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/tribhu05/Leetcode/tree/master/0509-fibonacci-number) |
 | [3693-climbing-stairs-ii](https://github.com/tribhu05/Leetcode/tree/master/3693-climbing-stairs-ii) |
 ## Sorting
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/tribhu05/Leetcode/tree/master/0127-word-ladder) |
+| [0279-perfect-squares](https://github.com/tribhu05/Leetcode/tree/master/0279-perfect-squares) |
 | [1202-smallest-string-with-swaps](https://github.com/tribhu05/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Bidirectional Search
 |  |
@@ -373,4 +376,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tribhu05/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/tribhu05/Leetcode/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/tribhu05/Leetcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
