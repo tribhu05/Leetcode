@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/tribhu05/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/tribhu05/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/tribhu05/Leetcode/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/tribhu05/Leetcode/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/tribhu05/Leetcode/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/tribhu05/Leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/tribhu05/Leetcode/tree/master/0131-palindrome-partitioning) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/tribhu05/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/tribhu05/Leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/tribhu05/Leetcode/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/tribhu05/Leetcode/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/tribhu05/Leetcode/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/tribhu05/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tribhu05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
