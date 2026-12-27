@@ -7,12 +7,10 @@ public:
 
         vector<vector<int>> dp(m + 1, vector<int>(n + 1, 0));
 
-        // Convert word1 to an empty string
         for (int i = 0; i <= m; i++) {
             dp[i][0] = i;
         }
 
-        // Convert an empty string to word2
         for (int j = 0; j <= n; j++) {
             dp[0][j] = j;
         }
@@ -24,9 +22,9 @@ public:
                     dp[i][j] = dp[i - 1][j - 1];
                 } else {
                     dp[i][j] = 1 + min({
-                        dp[i - 1][j],     // Delete
-                        dp[i][j - 1],     // Insert
-                        dp[i - 1][j - 1]  // Replace
+                        dp[i - 1][j],     
+                        dp[i][j - 1],     
+                        dp[i - 1][j - 1]  
                     });
                 }
             }
