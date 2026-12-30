@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/tribhu05/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/tribhu05/Leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/tribhu05/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/tribhu05/Leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/tribhu05/Leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/tribhu05/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/tribhu05/Leetcode/tree/master/0075-sort-colors) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tribhu05/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/tribhu05/Leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/tribhu05/Leetcode/tree/master/0134-gas-station) |
 | [0605-can-place-flowers](https://github.com/tribhu05/Leetcode/tree/master/0605-can-place-flowers) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/tribhu05/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/tribhu05/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/tribhu05/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/tribhu05/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/tribhu05/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/tribhu05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/tribhu05/Leetcode/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/tribhu05/Leetcode/tree/master/0091-decode-ways) |
